@@ -1,0 +1,4 @@
+name: kitchen-store-env
+description: AI environment for managing a kitchen store
+
+entry_point: kitchen_env:KitchenStoreEnv
